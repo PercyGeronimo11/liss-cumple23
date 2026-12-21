@@ -1,14 +1,3 @@
-export const COLORS = {
-  deepBlack: "#080808",
-  white: "#FAFAFA",
-  cream: "#F5F0E8",
-  softGold: "#C9A962",
-  pastelPink: "#E8D5D5",
-  mutedGray: "#6B6B6B",
-  glass: "rgba(255, 255, 255, 0.04)",
-  glassBorder: "rgba(255, 255, 255, 0.08)",
-} as const;
-
 export const AUDIO = {
   introSrc: "/audio/intro.mp3",
   recuerdosSrc: "/audio/recuerdos.mp3",
@@ -29,8 +18,6 @@ export const PHOTOS = {
 export const COVER = {
   backgroundImage:
     "https://images.unsplash.com/photo-1444464666168-49d633b86797?auto=format&fit=crop&w=1920&q=80",
-  photoSrc: PHOTOS.principal,
-  photoAlt: "Lisbeth Borda Riveros",
   eyebrow: "Para Lisss",
   title: "Un pequeño detalle",
   subtitle: "Por tu cumpleaños. Espero que disfrutes este recorrido.",

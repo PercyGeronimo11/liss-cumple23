@@ -52,13 +52,7 @@ export function CinematicPlayer({ scenes, onGateComplete }: CinematicPlayerProps
           transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
           className="absolute inset-0"
         >
-          <SceneRenderer
-            scene={currentScene}
-            isActive
-            isPaused={isPaused}
-            onGateContinue={handleGateContinue}
-            onVideoComplete={goNext}
-          />
+          <SceneRenderer scene={currentScene} onGateContinue={handleGateContinue} />
         </motion.div>
       </AnimatePresence>
 

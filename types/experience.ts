@@ -1,16 +1,6 @@
-export type ExperiencePhase =
-  | "cover"
-  | "boot"
-  | "act1"
-  | "transition"
-  | "act2"
-  | "finale";
+export type ExperiencePhase = "cover" | "boot" | "act1" | "finale";
 
-export type SceneType =
-  | "journey"
-  | "photo"
-  | "video"
-  | "gate";
+export type SceneType = "journey" | "gate";
 
 export type JourneyTheme = "travel" | "roses" | "sky" | "cake" | "quote";
 
@@ -31,20 +21,6 @@ export interface JourneyScene extends BaseScene {
   imagePosition?: string;
 }
 
-export interface PhotoScene extends BaseScene {
-  type: "photo";
-  src: string;
-  alt: string;
-  title: string;
-  caption: string;
-}
-
-export interface VideoScene extends BaseScene {
-  type: "video";
-  src: string;
-  maxDuration: number;
-}
-
 export interface GateScene extends BaseScene {
   type: "gate";
   title: string;
@@ -53,15 +29,6 @@ export interface GateScene extends BaseScene {
   image?: string;
 }
 
-export type Scene = JourneyScene | PhotoScene | VideoScene | GateScene;
-
-export interface MemoryItem {
-  id: string;
-  src: string;
-  alt: string;
-  title: string;
-  caption: string;
-  category: "recuerdos" | "nosotros";
-}
+export type Scene = JourneyScene | GateScene;
 
 export type AudioTrack = "intro" | "recuerdos";

@@ -24,7 +24,6 @@ export function useCinematicPlayer({
 
   const currentScene = scenes[currentIndex];
   const isGate = currentScene?.type === "gate";
-  const isVideo = currentScene?.type === "video";
   const canGoPrev = currentIndex > 0;
   const canGoNext = currentIndex < scenes.length - 1 && !isGate;
 
@@ -78,7 +77,7 @@ export function useCinematicPlayer({
       startedAtRef.current = null;
     }
 
-    if (!currentScene || effectivePaused || isGate || isVideo) return;
+    if (!currentScene || effectivePaused || isGate) return;
     if (currentScene.duration <= 0) return;
 
     startedAtRef.current = Date.now();
@@ -95,7 +94,6 @@ export function useCinematicPlayer({
     currentIndex,
     effectivePaused,
     isGate,
-    isVideo,
     scenes.length,
     goToIndex,
     clearTimer,
@@ -112,7 +110,6 @@ export function useCinematicPlayer({
     direction,
     isPaused: effectivePaused,
     isGate,
-    isVideo,
     canGoPrev,
     canGoNext,
     goNext,

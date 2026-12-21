@@ -14,8 +14,6 @@ interface ExperienceContextValue {
   phase: ExperiencePhase;
   setPhase: (phase: ExperiencePhase) => void;
   startExperience: () => void;
-  goToTransition: () => void;
-  startAct2: () => void;
   goToFinale: () => void;
   returnToCover: () => void;
 }
@@ -27,14 +25,6 @@ export function ExperienceProvider({ children }: { children: ReactNode }) {
 
   const startExperience = useCallback(() => {
     setPhase("boot");
-  }, []);
-
-  const goToTransition = useCallback(() => {
-    setPhase("transition");
-  }, []);
-
-  const startAct2 = useCallback(() => {
-    setPhase("act2");
   }, []);
 
   const goToFinale = useCallback(() => {
@@ -50,12 +40,10 @@ export function ExperienceProvider({ children }: { children: ReactNode }) {
       phase,
       setPhase,
       startExperience,
-      goToTransition,
-      startAct2,
       goToFinale,
       returnToCover,
     }),
-    [phase, startExperience, goToTransition, startAct2, goToFinale, returnToCover],
+    [phase, startExperience, goToFinale, returnToCover],
   );
 
   return (

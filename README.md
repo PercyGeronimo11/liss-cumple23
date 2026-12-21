@@ -1,6 +1,6 @@
 # Experiencia de Cumpleaños
 
-Experiencia cinematográfica interactiva en formato horizontal, construida con Next.js 15, Framer Motion y Howler.js.
+Experiencia cinematográfica interactiva, construida con Next.js 15, Framer Motion y Howler.js.
 
 ## Inicio rápido
 
@@ -9,7 +9,7 @@ npm install
 npm run dev
 ```
 
-Abre [http://localhost:3000](http://localhost:3000). En móvil, usa modo horizontal (landscape) para la mejor experiencia.
+Abre [http://localhost:3000](http://localhost:3000).
 
 ## Flujo
 
